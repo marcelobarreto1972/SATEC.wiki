@@ -1,4 +1,4 @@
-Welcome to the SATEC wiki!
+Welcome to the SATEC - Sistema Automatizado de Temperatura para Estética e Clínicas wiki!
 
 <img width="521" height="263" alt="image" src="https://github.com/user-attachments/assets/f426c53d-f997-45a1-a056-fa863150564b" />
 
